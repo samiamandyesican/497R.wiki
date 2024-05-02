@@ -1,0 +1,3 @@
+Devised in 1872, describes the statistical behaviour of a thermodynamic system that is not in a state of equilibrium. In modern literature, the term "BTE" is often used to refer to any kinetic equation that describes a change of a macroscopic quantity in a thermodynamic system, such as energy, charge, or particle number. Considers a probability distribution and so still applies at high altitudes. 
+
+$$ \frac{df}{dt} = (\frac{\partial f}{\partial t})_{force} + (\frac{\partial f}{\partial t})_{diff} + (\frac{\partial f}{\partial t})_{coll} $$
