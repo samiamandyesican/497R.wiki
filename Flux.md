@@ -1,0 +1,3 @@
+Flux describes any effect that appears to pass or travel (whether it actually moves or not) through a surface or substance. Flux is a concept in applied mathematics and vector calculus which has many applications to physics. For transport phenomena, flux is a vector quantity, describing the magnitude and direction of the flow of a substance or property. In vector calculus flux is a scalar quantity, defined as the surface integral of the perpendicular component of a vector field over a surface.
+
+![image](https://github.com/samiamandyesican/497R/assets/164415085/a5ab1110-f8b9-44d2-bdb8-7f01ae172580)
