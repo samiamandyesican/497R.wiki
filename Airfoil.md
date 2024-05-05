@@ -12,3 +12,22 @@ D &= N \sin \alpha + A \cos \alpha
 ```
 
 The **angle of attack** $\alpha$ is defined as the angle between the freestream and the chord line (or some other reference line of the vehicle). 
+
+![image](https://github.com/samiamandyesican/497R/assets/164415085/b9cdcbfc-72ea-4c58-a540-7f24a0d1ceb0)
+
+Normalizing coefficients for 3 dimensions (where $S$ is a reference area):
+
+- Coefficient of drag, $` C_D = \frac{D}{ \frac{1}{2} \rho V^2_{\infty} S } `$
+- Coefficient of lift, $` C_L = \frac{L}{ \frac{1}{2} \rho V^2_{\infty} S } `$
+- Coefficient of pitching moment, $` C_M = \frac{M}{ \frac{1}{2} \rho V^2_{\infty} S c } `$ where c is an additional reference length (e.g. chord for an airfoil)
+
+Normalizing coefficients for 2 dimensions (where c is a reference length):
+
+- Coefficient of drag, $` c_{ d } = \frac{d}{ \frac{1}{2} \rho V^2_{\infty} c } `$
+- Coefficient of lift, $` c_{ \ell } = \frac{\ell}{ \frac{1}{2} \rho V^2_{\infty} c } `$
+- Coefficient of moment, $` c_{ m } = \frac{m}{ \frac{1}{2} \rho V^2_{\infty} c^2 } `$
+
+![image](https://github.com/samiamandyesican/497R/assets/164415085/62f5c50a-9b7a-416d-ae5a-306a0184db20) 
+![image](https://github.com/samiamandyesican/497R/assets/164415085/0a13f128-85dc-4fa6-91b2-45de48f95c59)
+
+ 
