@@ -1,0 +1,1 @@
+The ratio of the tip-speed of a turbine relative to the freestream. 
