@@ -1,6 +1,6 @@
 Integral form:
 ```math
-\frac{\partial}{\partial t} \int_{V} \rho dV + \int_A \rho \vec{V} \cdot d \vec{A} = 0
+\frac{\partial}{\partial t} \int_{V\llap{-}} \rho dV\llap{-} + \int_A \rho \vec{V} \cdot d \vec{A} = 0
 ```
 
 Differential form:
