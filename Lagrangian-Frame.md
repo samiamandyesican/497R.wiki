@@ -1,0 +1,1 @@
+An infinitesimal mass of "tagged" fluid particles. The control volume moves about following the motion of the fluid, always containing the same fluid particles. 
