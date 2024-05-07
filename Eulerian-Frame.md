@@ -1,0 +1,1 @@
+A frame of reference that is fixed in space and fluid particles move through it. 
