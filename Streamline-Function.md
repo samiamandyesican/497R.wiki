@@ -1,0 +1,1 @@
+With potential flow it automatically satisfies irrotationality, but we must impose continuity to get Laplace's equation. With a stream function it automatically satisfies continuity, but we must impose irrotationality. Also it only works in 2D. 
