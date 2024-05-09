@@ -1,0 +1,1 @@
+Because potential flows always give us a drag of zero around any shape, we use this theorem to get a physically meaningful solution. It relates the circulation to the lift. 
