@@ -20,3 +20,7 @@ Can be thought of as a source and sink brought infinitely close together.
 
 ![image](https://github.com/samiamandyesican/497R/assets/164415085/000cb059-cb59-46d7-ad31-26b016bc309c)
 ![image](https://github.com/samiamandyesican/497R/assets/164415085/ddd376b1-ed40-4917-9be8-18d681f06947)
+
+## Superposition:
+We can combine these things to get stuff like a Rankine Oval or to simulate the ground by mirroring singularities on the other side of the ground:
+![image](https://github.com/samiamandyesican/497R/assets/164415085/847a87a8-f197-41fe-9ec8-c41643bbe000)
