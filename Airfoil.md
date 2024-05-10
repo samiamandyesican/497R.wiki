@@ -30,4 +30,7 @@ Normalizing coefficients for 2 dimensions (where c is a reference length):
 ![image](https://github.com/samiamandyesican/497R/assets/164415085/62f5c50a-9b7a-416d-ae5a-306a0184db20) 
 ![image](https://github.com/samiamandyesican/497R/assets/164415085/0a13f128-85dc-4fa6-91b2-45de48f95c59)
 
- 
+The Moment curve should plot as a relatively straight horizontal line.
+
+## Thin Airfoil Theory
+We want to simulate an arbitrary geometry using superposition of elementary solutions to the Laplace Equations.
