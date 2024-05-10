@@ -34,3 +34,5 @@ The Moment curve should plot as a relatively straight horizontal line.
 
 ## Thin Airfoil Theory
 We want to simulate an arbitrary geometry using superposition of elementary solutions to the Laplace Equations.
+
+We can describe an airfoil using $y_u(x)$ for the upp
