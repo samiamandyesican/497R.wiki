@@ -4,4 +4,4 @@
 
 If the outer boundary is unconfined then the pressure term also goes to zero! This means we can determine forces on the body just by measuring velocities and pressures in a domain surrounding the body.
 
-This is conservation of momentum, an alternative to F=ma.
+This is conservation of momentum, an alternative to F=ma. It is just the total derivative of Momentum.
