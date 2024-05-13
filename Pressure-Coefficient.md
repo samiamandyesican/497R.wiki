@@ -12,3 +12,11 @@ which is gauge pressure divided by dynamic pressure. **Gauge pressure** is the p
 
 <img width="442" alt="image" src="https://github.com/samiamandyesican/497R/assets/164415085/671249b1-1d1f-43c8-bba9-50438c371735">
 
+## Thin airfoils
+
+For thin airfoils the pressure coefficient is correct using Riegel's correction to be...
+```math
+C_p = 1- \left( \frac{V_{mod}}{V_{\infty}} \right)^2
+```
+
+Where $V_{mod}$ is from his correction.
