@@ -44,3 +44,5 @@ t(x) &= y_u(x) - y_l(x) \\
 ```
 
 **NOTE:** When we refer to thickness or camber we generally mean the maximum thickness or camber divided by the chord length. 
+
+**NOTE:** In thin airfoil theory we make an assumption called the *Kutta condition*.
