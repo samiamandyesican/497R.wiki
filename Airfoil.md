@@ -35,4 +35,12 @@ The Moment curve should plot as a relatively straight horizontal line.
 ## Thin Airfoil Theory
 We want to simulate an arbitrary geometry using superposition of elementary solutions to the Laplace Equations.
 
-We can describe an airfoil using $y_u(x)$ for the upp
+We can describe an airfoil using $y_u(x)$ for the upper surface and $y_l(x)$ for the lower surface. Therefore the thickness and camber are given by...
+```math
+\begin{align*}
+t(x) &= y_u(x) - y_l(x) \\
+\bar y (x) &= \frac{1}{2} (y_u(x) + y_l(x))
+\end{align*}
+```
+
+**NOTE:** When we refer to thickness or camber we generally mean the maximum thickness or camber divided by the chord length. 
