@@ -49,5 +49,6 @@ t(x) &= y_u(x) - y_l(x) \\
 
 ## Airfoil Polar
 
-The polar of an airfoil is just a graph of its data over a range of angles of attack.
+The polar of an airfoil is just a graph of its data over a range of angles of attack. The slope of coefficient of lift with respect to angle of attack is theoretically a maximum of $2\pi$. The image below shows several polars of a 4412 airfoil, with different Reynold's numbers.
+
 ![image](https://github.com/samiamandyesican/497R/assets/164415085/350c247e-87b0-42de-91df-fe79637408cc)
