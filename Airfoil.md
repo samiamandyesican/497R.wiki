@@ -46,3 +46,8 @@ t(x) &= y_u(x) - y_l(x) \\
 **NOTE:** When we refer to thickness or camber we generally mean the maximum thickness or camber divided by the chord length. 
 
 **NOTE:** In thin airfoil theory we make an assumption called the *Kutta condition*.
+
+## Airfoil Polar
+
+The polar of an airfoil is just a graph of its data over a range of angles of attack.
+![image](https://github.com/samiamandyesican/497R/assets/164415085/350c247e-87b0-42de-91df-fe79637408cc)
