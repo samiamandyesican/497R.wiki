@@ -1,0 +1,1 @@
+Finite wings (not airfoils) have a *crossflow* component of velocity perpendicular to airfoils.
