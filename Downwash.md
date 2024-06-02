@@ -10,3 +10,5 @@ Finite wings (not airfoils) have a *crossflow* component of velocity perpendicul
 
 Formation flight reduces the angle of attack of adjacent aircraft since it is induced upward *Induced angle of attack*: $\alpha_{eff} = \alpha - \alpha_i$
 
+![image](https://github.com/samiamandyesican/497R/assets/164415085/80bdea15-f820-4067-933f-29b0025d1f79)
+
