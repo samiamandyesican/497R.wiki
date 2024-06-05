@@ -1,0 +1,1 @@
+Induced velocity normal to the section of the wing.
