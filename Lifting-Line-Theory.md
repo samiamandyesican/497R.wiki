@@ -30,3 +30,18 @@ D_i = \frac{L^2}{q_{\infty}\pi b^2}
 ![image](https://github.com/samiamandyesican/497R/assets/164415085/cf415914-a271-4a73-9a7f-5cc17f31cd41)
 
 The induced drag is constant if $c(y)\alpha{y}$ is elliptical (for example, constant twist, elliptical chord distribution).
+
+## General Lift Distribution
+Uses fourier series under the assumption of a small angle. Also uses *collocation method*, choosing N points long the span.  
+```math
+\begin{align*}
+C_L &= A_1 \pi A \\
+C_{Di} &= \frac{C_L^2}{\pi A e_{inv}} \\
+D_i &= \frac{L^2}{q\pi b^2 e_{inv}}
+\end{align*}
+```
+
+Where $e_{inv}$  is the *inviscid span efficiency*, which can be considered a measure of how close a lift distribution is to elliptic. All planar distributions will have $e_{inv} \leq 1$. A nonplanar lift distribution can increase it to be greater than 1. 
+```math
+e_{inv} = \left( \sum_{n=1}^N n \left( \frac{A_n}{A_1} \right)^2 \right)^{-1}
+```
