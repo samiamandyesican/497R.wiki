@@ -41,7 +41,7 @@ D_i &= \frac{L^2}{q\pi b^2 e_{inv}}
 \end{align*}
 ```
 
-Where $e_{inv}$  is the *inviscid span efficiency*, which can be considered a measure of how close a lift distribution is to elliptic. All planar distributions will have $e_{inv} \leq 1$. A nonplanar lift distribution can increase it to be greater than 1. 
+Where $e_{inv}$  is the *inviscid span efficiency*, which can be considered a measure of how close a lift distribution is to elliptic. All planar distributions will have $e_{inv} \leq 1$. A nonplanar lift distribution can increase it to be greater than 1. A is aspect ratio.
 ```math
 e_{inv} = \left( \sum_{n=1}^N n \left( \frac{A_n}{A_1} \right)^2 \right)^{-1} = \frac{C_L^2}{\pi A C_{Di}}
 ```
