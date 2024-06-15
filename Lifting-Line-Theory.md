@@ -48,4 +48,12 @@ Where $e_{inv}$  is the *inviscid span efficiency*
 e_{inv} = \left( \sum_{n=1}^N n \left( \frac{A_n}{A_1} \right)^2 \right)^{-1} = \frac{C_L^2}{\pi A C_{Di}}
 ```
 
-## Coefficients of Lift, Drag, and Moment
+### Coefficients of Lift, Drag, and Moment
+```math
+\begin{align*}
+C_L &= \frac{L}{\frac{1}{2} \rho V_{\infty}^2 S} \\
+C_D &= \frac{D}{\frac{1}{2} \rho V_{\infty}^2 S} \\
+C_M &= \frac{M}{\frac{1}{2} \rho V_{\infty}^2 Sc}
+\end{align*}
+```
+where $S$ is the reference area and $c$ is the chord length. For a finite wing $C_L = m ( \alpha_0 - \alpha - \alpha_i)$ where $m$ is the lift-curve slope for small angles of attack (since the downwash induces a velocity).
