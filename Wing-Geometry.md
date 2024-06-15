@@ -32,7 +32,7 @@ Given by: $AR = \frac{b^2}{S_{ref}}$
 ### Taper Ratio
 Given by: $\lambda = \frac{c_t}{c_r}$ and is how much the chord changes. Modern transport aircraft typically have a taper ratio of around 0.2.
 
-### Mean Geometric and Aerodynamic Chord
+### Mean Geometric Chord and Mean Aerodynamic Chord
 *Geometric* (not used very much): $\bar{c} = \frac{S_{ref}}{b}$  
 *Aerodynamic chord* (typically used as length scale in Reynolds number calculations)c:
 ```math
