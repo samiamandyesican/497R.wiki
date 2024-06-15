@@ -47,3 +47,5 @@ Where $e_{inv}$  is the *inviscid span efficiency*
 ```math
 e_{inv} = \left( \sum_{n=1}^N n \left( \frac{A_n}{A_1} \right)^2 \right)^{-1} = \frac{C_L^2}{\pi A C_{Di}}
 ```
+
+## Coefficients of Lift, Drag, and Moment
