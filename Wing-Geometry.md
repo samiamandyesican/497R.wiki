@@ -46,3 +46,5 @@ For linearly tapered wings this integral evaluates to:
 ```math
 c_{mac} = \frac{2}{3}\left( c_r+c_t-\frac{c_r c_t}{c_r+c_t} \right)
 ```
+
+![image](https://github.com/samiamandyesican/497R/assets/164415085/d105146a-2daf-4809-9e52-cd488d1ed052)
