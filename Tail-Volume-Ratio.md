@@ -1,3 +1,13 @@
-$V_T = \frac{S_T l_T}{S \bar{c}}$ where $l_T$ is the moment arm of tail (usually measured from center of gravity to mean aerodynamic center of the tail), $S_T$ is the characteristic area of the tail, $S$ is the characacteristic area of the wing, and $\bar{c}$ is the average chord of the wing.
+```math
+\begin{align*}
+V_TH &= \frac{S_{TH} l_{TH}}{S \bar{c}} \\
+V_{TV} &= \frac{S_{TV} l_{TV}}{S b}
+\end{align*}
+```
+
+
+where $l_T$ is the moment arm of tail (usually measured from mean aerodynamic chord of the wing to mean aerodynamic center of the tail), $S_T$ is the characteristic area of the tail, $S$ is the characacteristic area of the wing, $\bar{c}$ is the average chord of the wing, and $b$ is the span.
 
 It measures how much effect the tailplane is going to have on stabilizing the aircraft.
+
+![image](https://github.com/samiamandyesican/497R/assets/164415085/d0c44a84-251b-4508-baec-0f50fcfe1891)
