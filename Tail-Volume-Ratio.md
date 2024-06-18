@@ -1,6 +1,6 @@
 ```math
 \begin{align*}
-V_TH &= \frac{S_{TH} l_{TH}}{S \bar{c}} \\
+V_{TH} &= \frac{S_{TH} l_{TH}}{S \bar{c}} \\
 V_{TV} &= \frac{S_{TV} l_{TV}}{S b}
 \end{align*}
 ```
