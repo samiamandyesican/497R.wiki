@@ -19,7 +19,7 @@ This means that *an elliptic lift distribution produces constant downwash along 
 
 Induced drag (where A is the reference area):
 ```math
-C_{Di} = \frac{C_L^2}{\pi A}
+C_{Di} = \frac{C_L^2}{\pi (AR)}
 ```
 
 Multiplying by dynamic pressure gives drag:
