@@ -35,8 +35,8 @@ The induced drag is constant if $c(y)\alpha{y}$ is elliptical (for example, cons
 Uses fourier series under the assumption of a small angle. Also uses *collocation method*, choosing N points long the span.  
 ```math
 \begin{align*}
-C_L &= A_1 \pi A \\
-C_{Di} &= \frac{C_L^2}{\pi A e_{inv}} \\
+C_L &= A_1 \pi (AR) \\
+C_{Di} &= \frac{C_L^2}{\pi (AR) e_{inv}} \\
 D_i &= \frac{L^2}{q\pi b^2 e_{inv}}
 \end{align*}
 ```
