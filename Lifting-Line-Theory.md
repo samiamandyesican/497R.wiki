@@ -12,7 +12,7 @@ Efficient design from an induced drag point of view. Where $L_0$ is the max circ
 \Gamma (y) &= \Gamma_0 \sqrt{1- \left( \frac{y}{b/2} \right)^2} \\
 L &= C_L \frac{1}{2} \rho V_{\infty}^2S \\
 \Gamma_0 &= \frac{2v_{\infty}SC_L}{b \pi} \\
-w(\theta) = - \frac{\Gamma_0}{2b}
+w(\theta) &= - \frac{\Gamma_0}{2b}
 \end{align*}
 ```
 This means that *an elliptic lift distribution produces constant downwash along the wing*. 
