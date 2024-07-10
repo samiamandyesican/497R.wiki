@@ -3,6 +3,8 @@ Based on using infinitely many horseshoe shaped Vortex Filaments.
 ![image](https://github.com/samiamandyesican/497R/assets/164415085/ae2aef41-90e8-4061-a046-e31a21658eaf)
 
 ## Fundamental equation of lifting line theory:
+![image](https://github.com/samiamandyesican/497R/assets/164415085/cbd6fbc2-8bca-4368-b7e5-29230a7debe4)
+
 ![image](https://github.com/samiamandyesican/497R/assets/164415085/3078dc20-3331-4cf2-81b1-ff6659375000)
 
 ![image](https://github.com/samiamandyesican/497R/assets/164415085/5b5576c5-1773-4d6d-b1c1-695e1c7f0774)
