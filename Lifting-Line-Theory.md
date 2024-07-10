@@ -5,6 +5,9 @@ Based on using infinitely many horseshoe shaped Vortex Filaments.
 ## Fundamental equation of lifting line theory:
 ![image](https://github.com/samiamandyesican/497R/assets/164415085/3078dc20-3331-4cf2-81b1-ff6659375000)
 
+![image](https://github.com/samiamandyesican/497R/assets/164415085/5b5576c5-1773-4d6d-b1c1-695e1c7f0774)
+
+
 ## Elliptic Lift Distribution
 Efficient design from an induced drag point of view. Where $L_0$ is the max circulation at the middle of the wing:
 ```math
