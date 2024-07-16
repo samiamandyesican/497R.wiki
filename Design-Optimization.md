@@ -27,10 +27,19 @@ No algorithm is efficient or even appropriate for all types of problems. First, 
 
 ![image](https://github.com/user-attachments/assets/716e403d-47f4-4fee-90fb-294b757c1031)
 
-One other consideration is whether functions are stochastic (repeated iterations output different results)
+![image](https://github.com/user-attachments/assets/167eba52-3ba2-4b54-8cb2-32d56a0256b4)
+
+
+One other consideration is whether functions or outputs are stochastic (repeated iterations output different results)
 
 ### Gradient free algorithms
 They don't require taking derivatives. They just hard-compute stuff and then use big-brain methods to find the best solution based on your given objective and constraints.
 
 ### Gradient-based algorithms
-Use gradients of both the objective and constraint functions with respect to the design variables.
+Use gradients of both the objective and constraint functions with respect to the design variables. It is vital that the gradients are accurate (given functions must be smooth, especially near convergence).  
+
+### Local vs Global Search
+Local chooses a series of steps starting from a single point that hopefully converge to a local optimum. Global search attempts to search the whole design space. Note that neither method can prove an optimum is global (the function isn't multimodal) except for particular cases. It is also possible to use a global search to provide starting points for local searches. Global search increases the likelihood that we converge to a global optimum rather than local, but it is by no means guaranteed. 
+
+### Heuristics (common sense) and surrogate functions
+Sometimes simpler approximations of functions just makes things better from a pragmatic point of view. Additionally, heuristic (gradient free) methods usually handle noisy functions more effectively. 
